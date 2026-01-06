@@ -2,6 +2,10 @@ package com.gomolemo.lrucache;
 
 import java.util.HashMap;
 
+/**
+ * LRUCache implements a Least Recently Used cache.
+ * Supports O(1) get and put operations using HashMap + Doubly Linked List.
+ */
 
 public class LRUCache {
     
@@ -25,8 +29,8 @@ public class LRUCache {
     public LRUCache(int capacity) {
         this.capacity = capacity;
         this.map = new HashMap<>();
-        this.head = new Node(0, 0); // Dummy head
-        this.tail = new Node(0, 0); // Dummy tail
+        this.head = new Node(0, 0); // Dummy head wanted to avoid using nulls
+        this.tail = new Node(0, 0); // Dummy tail 
         head.next = tail;
         tail.prev = head;
     }

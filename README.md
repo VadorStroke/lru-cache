@@ -23,7 +23,7 @@ It is structured as a **Maven project** and includes **JUnit tests** for verifyi
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/lru-cache.git
+git clone https://github.com/VadorStroke/lru-cache.git
 cd lru-cache
 ```
 
